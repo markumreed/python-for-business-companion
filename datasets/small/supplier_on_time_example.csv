@@ -1,0 +1,5 @@
+supplier,order_type,orders,on_time
+Supplier A,Standard,100,90
+Supplier A,Priority,1000,400
+Supplier B,Standard,1000,800
+Supplier B,Priority,100,30

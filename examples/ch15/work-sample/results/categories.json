@@ -1,0 +1,21 @@
+{
+  "bedding_bath_net_sales": 706.1805,
+  "bedding_bath_gross_profit": 451.1437,
+  "bedding_bath_margin_pct": 63.885,
+  "kitchen_net_sales": 542.3514,
+  "kitchen_gross_profit": 329.7348,
+  "kitchen_margin_pct": 60.7972,
+  "home_decor_net_sales": 468.0493,
+  "home_decor_gross_profit": 303.9622,
+  "home_decor_margin_pct": 64.9423,
+  "small_appliances_net_sales": 1050.2221,
+  "small_appliances_gross_profit": 267.5602,
+  "small_appliances_margin_pct": 25.4765,
+  "storage_net_sales": 305.0939,
+  "storage_gross_profit": 142.7541,
+  "storage_margin_pct": 49.1653,
+  "months_bedding_bath_led": 12,
+  "smallest_closed_month_lead": 6902.0,
+  "largest_closed_month_lead": 14426.0,
+  "december_1_to_10_lead": 162.0
+}

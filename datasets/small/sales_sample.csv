@@ -1,0 +1,15 @@
+line_id,transaction_id,transaction_date,store_id,store_region,channel,product_id,product_name,category,quantity,unit_price,discount_amount,unit_cost,returned,customer_id
+L0005655,T0002457,2026-03-01,S02,East,Store,P027,Air Fryer 6 qt,Small Appliances,1,119.00,0.00,84.00,False,C02631
+L0005656,T0002457,2026-03-01,S02,East,Store,P008,Utensil Set (6),Kitchen,1,22.00,0.00,6.80,False,C02631
+L0005657,T0002458,2026-03-01,S02,East,Store,P005,Ceramic Mug Set (4),Kitchen,1,24.00,0.00,8.10,False,
+L0005658,T0002458,2026-03-01,S02,East,Store,P023,Throw Blanket,Bedding & Bath,1,45.00,0.00,14.80,False,
+L0005659,T0002458,2026-03-01,S02,East,Store,P027,Air Fryer 6 qt,Small Appliances,1,119.00,0.00,84.00,False,
+L0005661,T0002460,2026-03-01,S02,East,Store,P006,Glass Storage Containers (10),Kitchen,1,34.00,0.00,12.90,False,
+L0005662,T0002460,2026-03-01,S02,East,Store,P048,Woven Basket Set,Home Decor,1,44.00,0.00,14.20,False,
+L0005663,T0002460,2026-03-01,S02,East,Store,P043,Scented Candle Trio,Home Decor,1,29.00,0.00,7.90,False,
+L0005768,T0002504,2026-03-02,S02,East,Store,P008,Utensil Set (6),Kitchen,3,22.00,6.60,6.80,False,C02357
+L0005769,T0002504,2026-03-02,S02,East,Store,P018,Weighted Blanket 15 lb,Bedding & Bath,1,119.00,0.00,46.00,False,C02357
+L0005848,T0002537,2026-03-03,S02,East,Store,P014,Linen Duvet Cover Queen,Bedding & Bath,1,149.00,0.00,52.00,False,C01723
+L0005849,T0002537,2026-03-03,S02,East,Store,P050,Fabric Bins (6),Storage,1,36.00,0.00,17.50,False,C01723
+L0005850,T0002537,2026-03-03,S02,East,Store,P007,Dutch Oven 5.5 qt,Kitchen,1,89.00,0.00,38.00,False,C01723
+L0005851,T0002537,2026-03-03,S02,East,Store,P030,Electric Kettle,Small Appliances,1,49.00,0.00,33.00,False,C01723

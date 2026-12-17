@@ -1,0 +1,11 @@
+{
+  "canyon_gate_per_day": 796.6013,
+  "others_per_day_own_low": 844.1599,
+  "others_per_day_own_high": 906.7342,
+  "gap_own_smallest_pct": -5.6338,
+  "gap_own_largest_pct": -12.1461,
+  "others_per_day_same_low": 965.762,
+  "others_per_day_same_high": 1051.7757,
+  "gap_same_smallest_pct": -17.5158,
+  "gap_same_largest_pct": -24.2613
+}

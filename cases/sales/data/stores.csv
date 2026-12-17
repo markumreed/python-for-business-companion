@@ -1,0 +1,10 @@
+store_id,store_name,region,store_type,opened_date,square_feet,distribution_center
+S01,Harbor Square,East,Flagship,2014-04-12,12000,DC-EAST
+S02,Riverside,East,Standard,2016-09-03,7500,DC-EAST
+S03,Lakeshore,North,Standard,2017-05-20,7200,DC-EAST
+S04,Pinecrest Outlet,North,Outlet,2019-11-01,9000,DC-EAST
+S05,Bayview,South,Standard,2018-03-17,7800,DC-WEST
+S06,Palm Court,South,Standard,2020-10-10,7000,DC-WEST
+S07,Mesa Vista,West,Flagship,2015-06-06,11500,DC-WEST
+S08,Canyon Gate,West,Standard,2026-08-15,7400,DC-WEST
+WEB,HarborPoint.com,Online,Online,2019-02-01,,

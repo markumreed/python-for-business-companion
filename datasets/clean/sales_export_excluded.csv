@@ -1,0 +1,76 @@
+line_id,transaction_id,transaction_date,store_id,store_region,channel,product_id,product_name,category,quantity,unit_price,discount_amount,unit_cost,returned,customer_id,reason
+L0017994,T0007980,2026-06-14,S03,North,Store,P018,Weighted Blanket 15 lb,Bedding & Bath,1,119.0,0.0,46.0,False,C01690,exact duplicate of an earlier row
+L0017995,T0007981,2026-06-14,S03,North,Store,P011,Dinnerware Set (16),Kitchen,1,79.0,0.0,31.5,False,,exact duplicate of an earlier row
+L0017996,T0007982,2026-06-14,S03,North,Store,P005,Ceramic Mug Set (4),Kitchen,1,24.0,0.0,8.1,False,,exact duplicate of an earlier row
+L0017997,T0007982,2026-06-14,S03,North,Store,P033,Hand Mixer,Small Appliances,1,45.0,0.0,30.0,False,,exact duplicate of an earlier row
+L0017998,T0007983,2026-06-14,S03,North,Store,P030,Electric Kettle,Small Appliances,1,49.0,0.0,33.0,False,,exact duplicate of an earlier row
+L0017999,T0007984,2026-06-14,S03,North,Store,P051,Shoe Rack 3-Tier,Storage,2,39.0,0.0,19.4,False,,exact duplicate of an earlier row
+L0018000,T0007985,2026-06-14,S03,North,Store,P020,Quilt Full/Queen,Bedding & Bath,1,129.0,0.0,45.5,False,C00954,exact duplicate of an earlier row
+L0018001,T0007985,2026-06-14,S03,North,Store,P016,Bath Towel Set (6),Bedding & Bath,1,59.0,0.0,19.8,False,C00954,exact duplicate of an earlier row
+L0018002,T0007986,2026-06-14,S03,North,Store,P008,Utensil Set (6),Kitchen,1,22.0,0.0,6.8,False,,exact duplicate of an earlier row
+L0018003,T0007986,2026-06-14,S03,North,Store,P001,Chef's Knife 8 in.,Kitchen,2,64.0,0.0,24.5,False,,exact duplicate of an earlier row
+L0018004,T0007987,2026-06-14,S03,North,Store,P054,Drawer Organizers (5),Storage,1,24.0,0.0,10.9,False,C02130,exact duplicate of an earlier row
+L0018005,T0007988,2026-06-14,S03,North,Store,P013,Cotton Sheet Set Queen,Bedding & Bath,1,89.0,0.0,31.0,False,,exact duplicate of an earlier row
+L0018006,T0007988,2026-06-14,S03,North,Store,P043,Scented Candle Trio,Home Decor,1,29.0,0.0,7.9,False,,exact duplicate of an earlier row
+L0018007,T0007988,2026-06-14,S03,North,Store,P038,Floor Lamp,Home Decor,1,139.0,0.0,52.0,False,,exact duplicate of an earlier row
+L0018008,T0007989,2026-06-14,S03,North,Store,P023,Throw Blanket,Bedding & Bath,1,45.0,0.0,14.8,False,C01932,exact duplicate of an earlier row
+L0018112,T0008038,2026-06-15,S03,North,Store,P032,Slow Cooker 6 qt,Small Appliances,1,79.0,0.0,55.0,False,C00354,exact duplicate of an earlier row
+L0018113,T0008039,2026-06-15,S03,North,Store,P044,Area Rug 5x7,Home Decor,1,199.0,0.0,78.0,False,C00358,exact duplicate of an earlier row
+L0018114,T0008039,2026-06-15,S03,North,Store,P012,Wine Glasses (4),Kitchen,2,36.0,0.0,12.4,False,C00358,exact duplicate of an earlier row
+L0018115,T0008039,2026-06-15,S03,North,Store,P006,Glass Storage Containers (10),Kitchen,1,34.0,0.0,12.9,False,C00358,exact duplicate of an earlier row
+L0018116,T0008040,2026-06-15,S03,North,Store,P007,Dutch Oven 5.5 qt,Kitchen,1,89.0,0.0,38.0,False,,exact duplicate of an earlier row
+L0018117,T0008040,2026-06-15,S03,North,Store,P033,Hand Mixer,Small Appliances,2,45.0,0.0,30.0,True,,exact duplicate of an earlier row
+L0018118,T0008041,2026-06-15,S03,North,Store,P056,Over-Door Hooks,Storage,2,18.0,0.0,7.2,False,,exact duplicate of an earlier row
+L0018119,T0008041,2026-06-15,S03,North,Store,P002,Nonstick Skillet 10 in.,Kitchen,1,39.0,0.0,15.2,False,,exact duplicate of an earlier row
+L0000198V,T0000088,2026-01-03,S01,East,Store,P005,Ceramic Mug Set (4),Kitchen,0,24.0,0.0,8.1,False,,voided register line (quantity 0)
+L0000805V,T0000366,2026-01-09,S07,West,Store,P006,Glass Storage Containers (10),Kitchen,0,34.0,0.0,12.9,False,C02779,voided register line (quantity 0)
+L0001109V,T0000490,2026-01-12,S04,North,Store,P042,Framed Print 18x24,Home Decor,0,69.0,0.0,21.0,False,C03139,voided register line (quantity 0)
+L0001671V,T0000736,2026-01-18,S01,East,Store,P004,Cutting Board Set,Kitchen,0,29.0,0.0,9.4,False,,voided register line (quantity 0)
+L0002052V,T0000908,2026-01-22,S06,South,Store,P053,Pantry Containers (8),Storage,0,48.0,0.0,23.0,False,,voided register line (quantity 0)
+L0005404V,T0002341,2026-02-26,S04,North,Store,P051,Shoe Rack 3-Tier,Storage,0,39.0,0.0,19.4,False,,voided register line (quantity 0)
+L0007911V,T0003458,2026-03-21,S07,West,Store,P003,Stainless Saucepan 3 qt,Kitchen,0,49.0,0.0,19.8,False,,voided register line (quantity 0)
+L0010367V,T0004584,2026-04-12,S04,North,Store,P026,Blender 1200 W,Small Appliances,0,129.0,0.0,92.0,False,,voided register line (quantity 0)
+L0011943V,T0005311,2026-04-25,S07,West,Store,P047,Faux Plant 3 ft,Home Decor,0,59.0,0.0,19.5,False,C01616,voided register line (quantity 0)
+L0012159V,T0005396,2026-04-27,S07,West,Store,P038,Floor Lamp,Home Decor,0,139.0,0.0,52.0,False,C02228,voided register line (quantity 0)
+L0014020V,T0006207,2026-05-13,S01,East,Store,P001,Chef's Knife 8 in.,Kitchen,0,64.0,0.0,24.5,False,C01843,voided register line (quantity 0)
+L0014932V,T0006615,2026-05-20,S02,East,Store,P022,Shower Curtain,Bedding & Bath,0,32.0,0.0,10.1,False,,voided register line (quantity 0)
+L0015122V,T0006688,2026-05-22,S01,East,Store,P046,Picture Frame Set (3),Home Decor,0,32.0,0.0,9.6,False,C02495,voided register line (quantity 0)
+L0015484V,T0006858,2026-05-24,S04,North,Store,P006,Glass Storage Containers (10),Kitchen,0,34.0,0.0,12.9,False,,voided register line (quantity 0)
+L0016357V,T0007251,2026-05-31,S01,East,Store,P002,Nonstick Skillet 10 in.,Kitchen,0,39.0,0.0,15.2,False,,voided register line (quantity 0)
+L0016824V,T0007465,2026-06-05,S01,East,Store,P013,Cotton Sheet Set Queen,Bedding & Bath,0,89.0,0.0,31.0,False,C01009,voided register line (quantity 0)
+L0016970V,T0007533,2026-06-06,S03,North,Store,P040,Throw Pillow Covers (2),Home Decor,0,34.0,0.0,9.8,False,C02178,voided register line (quantity 0)
+L0017121V,T0007605,2026-06-07,S03,North,Store,P026,Blender 1200 W,Small Appliances,0,129.0,0.0,92.0,False,C01145,voided register line (quantity 0)
+L0017418V,T0007737,2026-06-09,S07,West,Store,P049,Closet Organizer,Storage,0,79.0,0.0,41.0,False,,voided register line (quantity 0)
+L0019525V,T0008658,2026-06-28,S03,North,Store,P045,Wall Clock,Home Decor,0,49.0,0.0,16.0,False,C02390,voided register line (quantity 0)
+L0019630V,T0008698,2026-06-29,S01,East,Store,P004,Cutting Board Set,Kitchen,0,29.0,0.0,9.4,False,,voided register line (quantity 0)
+L0020058V,T0008898,2026-07-03,S05,South,Store,P018,Weighted Blanket 15 lb,Bedding & Bath,0,119.0,0.0,46.0,False,,voided register line (quantity 0)
+L0020534V,T0009141,2026-07-07,S05,South,Store,P021,Mattress Protector Queen,Bedding & Bath,0,54.0,0.0,18.9,False,C01497,voided register line (quantity 0)
+L0021219V,T0009433,2026-07-12,S05,South,Store,P002,Nonstick Skillet 10 in.,Kitchen,0,39.0,0.0,15.2,False,,voided register line (quantity 0)
+L0021845V,T0009688,2026-07-18,S04,North,Store,P051,Shoe Rack 3-Tier,Storage,0,39.0,0.0,19.4,False,C00449,voided register line (quantity 0)
+L0023276V,T0010335,2026-07-31,S07,West,Store,P031,Food Processor,Small Appliances,0,149.0,0.0,106.0,False,C00587,voided register line (quantity 0)
+L0024674V,T0010971,2026-08-12,S04,North,Store,P025,Stand Mixer 5 qt,Small Appliances,0,329.0,0.0,238.0,False,C00646,voided register line (quantity 0)
+L0024828V,T0011048,2026-08-13,S07,West,Store,P021,Mattress Protector Queen,Bedding & Bath,0,54.0,0.0,18.9,False,C03039,voided register line (quantity 0)
+L0028276V,T0012581,2026-09-11,S03,North,Store,P051,Shoe Rack 3-Tier,Storage,0,39.0,0.0,19.4,False,C00987,voided register line (quantity 0)
+L0028377V,T0012629,2026-09-12,S02,East,Store,P014,Linen Duvet Cover Queen,Bedding & Bath,0,149.0,0.0,52.0,False,,voided register line (quantity 0)
+L0029009V,T0012913,2026-09-17,S01,East,Store,P017,Waffle Robe,Bedding & Bath,0,69.0,0.0,22.5,False,C02675,voided register line (quantity 0)
+L0029309V,T0013054,2026-09-19,S06,South,Store,P005,Ceramic Mug Set (4),Kitchen,0,24.0,0.0,8.1,False,,voided register line (quantity 0)
+L0029886V,T0013308,2026-09-24,S04,North,Store,P048,Woven Basket Set,Home Decor,0,44.0,0.0,14.2,False,,voided register line (quantity 0)
+L0030646V,T0013650,2026-10-01,S03,North,Store,P036,Air Purifier,Small Appliances,0,199.0,0.0,141.0,False,,voided register line (quantity 0)
+L0031113V,T0013886,2026-10-04,S05,South,Store,P052,Under-Bed Storage (2),Storage,0,42.0,0.0,20.8,False,C02658,voided register line (quantity 0)
+L0031155V,T0013912,2026-10-04,S07,West,Store,P015,Down-Alternative Pillows (2),Bedding & Bath,0,49.0,0.0,16.5,False,C01622,voided register line (quantity 0)
+L0031326V,T0013994,2026-10-06,S07,West,Store,P006,Glass Storage Containers (10),Kitchen,0,34.0,0.0,12.9,False,,voided register line (quantity 0)
+L0033342V,T0014907,2026-10-23,S05,South,Store,P038,Floor Lamp,Home Decor,0,139.0,0.0,52.0,False,C01474,voided register line (quantity 0)
+L0033776V,T0015111,2026-10-26,S03,North,Store,P015,Down-Alternative Pillows (2),Bedding & Bath,0,49.0,0.0,16.5,False,C00472,voided register line (quantity 0)
+L0034047V,T0015233,2026-10-28,S07,West,Store,P021,Mattress Protector Queen,Bedding & Bath,0,54.0,0.0,18.9,False,C03178,voided register line (quantity 0)
+L0034585V,T0015482,2026-11-01,S05,South,Store,P003,Stainless Saucepan 3 qt,Kitchen,0,49.0,0.0,19.8,False,,voided register line (quantity 0)
+L0035885V,T0016065,2026-11-09,S07,West,Store,P007,Dutch Oven 5.5 qt,Kitchen,0,89.0,0.0,38.0,False,C01381,voided register line (quantity 0)
+L0036919V,T0016555,2026-11-15,S08,West,Store,P047,Faux Plant 3 ft,Home Decor,0,59.0,0.0,19.5,False,C01914,voided register line (quantity 0)
+L0037338V,T0016717,2026-11-18,S02,East,Store,P022,Shower Curtain,Bedding & Bath,0,32.0,0.0,10.1,False,C03115,voided register line (quantity 0)
+L0038783V,T0017355,2026-11-27,S07,West,Store,P023,Throw Blanket,Bedding & Bath,0,45.0,0.0,14.8,False,,voided register line (quantity 0)
+L0038919V,T0017414,2026-11-28,S03,North,Store,P006,Glass Storage Containers (10),Kitchen,0,34.0,0.0,12.9,False,C00952,voided register line (quantity 0)
+L0038931V,T0017422,2026-11-28,S03,North,Store,P005,Ceramic Mug Set (4),Kitchen,0,24.0,0.0,8.1,False,,voided register line (quantity 0)
+L0039136V,T0017515,2026-11-29,S03,North,Store,P024,Hand Towel Set (4),Bedding & Bath,0,28.0,0.0,8.7,False,,voided register line (quantity 0)
+L0039623V,T0017727,2026-12-02,S02,East,Store,P040,Throw Pillow Covers (2),Home Decor,0,34.0,0.0,9.8,False,,voided register line (quantity 0)
+L0040230V,T0018014,2026-12-05,S03,North,Store,P054,Drawer Organizers (5),Storage,0,24.0,0.0,10.9,False,,voided register line (quantity 0)
+L0040575V,T0018193,2026-12-06,S06,South,Store,P004,Cutting Board Set,Kitchen,0,29.0,0.0,9.4,False,C00111,voided register line (quantity 0)
+L0041106V,T0018418,2026-12-09,S05,South,Store,P027,Air Fryer 6 qt,Small Appliances,0,119.0,0.0,84.0,False,C02691,voided register line (quantity 0)

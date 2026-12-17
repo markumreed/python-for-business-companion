@@ -1,0 +1,249 @@
+campaign_id,campaign_name,channel,week_start,impressions,clicks,conversions,spend,attributed_revenue
+CMP01,Search - Always On,Search,2026-01-05,37764,1825,30,515.50,4372.10
+CMP01,Search - Always On,Search,2026-01-12,41697,2126,43,487.24,6646.62
+CMP01,Search - Always On,Search,2026-01-19,48854,2126,37,429.35,5445.23
+CMP01,Search - Always On,Search,2026-01-26,43673,2142,40,495.36,5140.71
+CMP01,Search - Always On,Search,2026-02-02,39901,1631,27,450.58,3883.69
+CMP01,Search - Always On,Search,2026-02-09,44618,2219,47,473.71,5905.70
+CMP01,Search - Always On,Search,2026-02-16,48044,2073,37,418.53,4531.33
+CMP01,Search - Always On,Search,2026-02-23,43950,2003,36,485.14,5334.65
+CMP01,Search - Always On,Search,2026-03-02,49503,2484,51,486.16,5829.69
+CMP01,Search - Always On,Search,2026-03-09,39813,1798,35,479.42,4437.74
+CMP01,Search - Always On,Search,2026-03-16,39328,1846,32,511.09,3736.78
+CMP01,Search - Always On,Search,2026-03-23,41005,1874,39,547.87,4682.32
+CMP01,Search - Always On,Search,2026-03-30,48330,1889,32,527.74,4042.83
+CMP01,Search - Always On,Search,2026-04-06,53916,2143,42,461.92,4979.07
+CMP01,Search - Always On,Search,2026-04-13,49853,2350,39,494.35,6008.49
+CMP01,Search - Always On,Search,2026-04-20,44626,2110,36,461.23,5120.42
+CMP01,Search - Always On,Search,2026-04-27,45290,2258,47,486.69,5624.64
+CMP01,Search - Always On,Search,2026-05-04,52716,2055,41,581.58,6296.27
+CMP01,Search - Always On,Search,2026-05-11,48169,2430,41,519.66,5675.76
+CMP01,Search - Always On,Search,2026-05-18,45041,2167,36,531.45,4757.40
+CMP01,Search - Always On,Search,2026-05-25,49945,2350,43,554.65,4990.40
+CMP01,Search - Always On,Search,2026-06-01,51730,2116,34,502.60,4453.61
+CMP01,Search - Always On,Search,2026-06-08,42859,2000,42,466.04,4900.58
+CMP01,Search - Always On,Search,2026-06-15,53315,2472,50,479.88,6507.63
+CMP01,Search - Always On,Search,2026-06-22,48242,2487,43,473.88,6586.61
+CMP01,Search - Always On,Search,2026-06-29,41605,2103,41,541.84,5365.53
+CMP01,Search - Always On,Search,2026-07-06,50201,2578,51,536.57,7570.08
+CMP01,Search - Always On,Search,2026-07-13,40751,1990,43,528.73,6183.44
+CMP01,Search - Always On,Search,2026-07-20,52752,2245,45,456.26,6908.84
+CMP01,Search - Always On,Search,2026-07-27,39140,1761,36,461.70,4316.76
+CMP01,Search - Always On,Search,2026-08-03,40777,2094,43,544.60,6320.37
+CMP01,Search - Always On,Search,2026-08-10,52959,2057,44,540.01,6550.60
+CMP01,Search - Always On,Search,2026-08-17,42962,1837,39,538.57,5364.38
+CMP01,Search - Always On,Search,2026-08-24,53544,2298,45,500.21,5531.64
+CMP01,Search - Always On,Search,2026-08-31,48752,2203,46,510.37,6342.29
+CMP01,Search - Always On,Search,2026-09-07,43969,2133,34,539.34,5066.96
+CMP01,Search - Always On,Search,2026-09-14,52259,2064,41,466.78,5843.33
+CMP01,Search - Always On,Search,2026-09-21,47526,2167,45,460.42,6359.47
+CMP01,Search - Always On,Search,2026-09-28,40455,1908,41,452.69,5022.29
+CMP01,Search - Always On,Search,2026-10-05,41973,1913,36,539.28,4896.99
+CMP01,Search - Always On,Search,2026-10-12,49841,2537,55,512.81,6405.06
+CMP01,Search - Always On,Search,2026-10-19,54376,2079,37,538.34,4839.31
+CMP01,Search - Always On,Search,2026-10-26,42404,2104,43,505.45,4924.80
+CMP01,Search - Always On,Search,2026-11-02,55289,2558,48,640.67,5610.01
+CMP01,Search - Always On,Search,2026-11-09,57628,2679,49,553.70,7232.06
+CMP01,Search - Always On,Search,2026-11-16,47458,1822,37,635.64,4887.14
+CMP01,Search - Always On,Search,2026-11-23,49466,2268,46,584.59,6821.15
+CMP01,Search - Always On,Search,2026-11-30,52177,2376,45,633.23,6517.15
+CMP02,Search - Holiday Gifts,Search,2026-11-02,75708,4050,79,1063.98,10806.73
+CMP02,Search - Holiday Gifts,Search,2026-11-09,83329,4551,92,1095.44,11079.54
+CMP02,Search - Holiday Gifts,Search,2026-11-16,79113,3759,83,1053.97,12730.27
+CMP02,Search - Holiday Gifts,Search,2026-11-23,90764,4558,86,979.35,11074.54
+CMP02,Search - Holiday Gifts,Search,2026-11-30,76308,3327,79,1003.81,11822.65
+CMP03,Social - Spring Refresh,Social,2026-03-02,226912,2352,18,679.53,2338.25
+CMP03,Social - Spring Refresh,Social,2026-03-09,203871,2552,17,672.64,2531.44
+CMP03,Social - Spring Refresh,Social,2026-03-16,206617,2746,24,718.52,3064.26
+CMP03,Social - Spring Refresh,Social,2026-03-23,225487,2700,19,731.01,2403.87
+CMP03,Social - Spring Refresh,Social,2026-03-30,225295,3007,20,751.11,2659.09
+CMP03,Social - Spring Refresh,Social,2026-04-06,176204,2184,17,771.88,2512.90
+CMP03,Social - Spring Refresh,Social,2026-04-13,203246,2171,17,692.49,2315.64
+CMP03,Social - Spring Refresh,Social,2026-04-20,227935,2347,18,727.78,2633.52
+CMP03,Social - Spring Refresh,Social,2026-04-27,228799,2692,23,710.34,3197.83
+CMP03,Social - Spring Refresh,Social,2026-05-04,193673,2092,14,784.06,1742.02
+CMP03,Social - Spring Refresh,Social,2026-05-11,202966,2086,15,749.42,2089.52
+CMP03,Social - Spring Refresh,Social,2026-05-18,193500,2181,18,842.74,2364.14
+CMP03,Social - Spring Refresh,Social,2026-05-25,240710,2937,22,818.58,2747.41
+CMP04,Social - Summer Living,Social,2026-06-01,178852,2242,17,692.49,1945.56
+CMP04,Social - Summer Living,Social,2026-06-08,225440,2780,19,725.93,2210.99
+CMP04,Social - Summer Living,Social,2026-06-15,190332,2060,13,696.93,1515.60
+CMP04,Social - Summer Living,Social,2026-06-22,174350,2177,16,715.87,2463.49
+CMP04,Social - Summer Living,Social,2026-06-29,197807,2283,14,734.59,1971.74
+CMP04,Social - Summer Living,Social,2026-07-27,169108,2098,13,718.38,1673.81
+CMP04,Social - Summer Living,Social,2026-08-03,177793,2074,14,628.49,1722.99
+CMP04,Social - Summer Living,Social,2026-08-10,211108,2209,17,723.50,1980.64
+CMP04,Social - Summer Living,Social,2026-08-17,212198,2202,14,724.41,1920.05
+CMP04,Social - Summer Living,Social,2026-08-24,197669,1951,12,717.73,1678.03
+CMP04,Social - Summer Living,Social,2026-08-31,200453,2436,16,715.52,2337.73
+CMP05,Email - Loyalty Monthly,Email,2026-01-05,9178,786,16,58.70,2351.29
+CMP05,Email - Loyalty Monthly,Email,2026-01-12,10168,931,22,58.25,3053.65
+CMP05,Email - Loyalty Monthly,Email,2026-01-19,10400,881,18,56.80,2329.42
+CMP05,Email - Loyalty Monthly,Email,2026-01-26,10972,796,21,56.07,2548.80
+CMP05,Email - Loyalty Monthly,Email,2026-02-02,10164,824,16,55.88,2357.73
+CMP05,Email - Loyalty Monthly,Email,2026-02-09,11160,813,17,55.46,1965.15
+CMP05,Email - Loyalty Monthly,Email,2026-02-16,9065,689,18,52.27,2630.00
+CMP05,Email - Loyalty Monthly,Email,2026-02-23,8311,648,14,50.86,1911.46
+CMP05,Email - Loyalty Monthly,Email,2026-03-02,10515,851,18,60.55,2197.03
+CMP05,Email - Loyalty Monthly,Email,2026-03-09,9551,873,18,52.40,2170.32
+CMP05,Email - Loyalty Monthly,Email,2026-03-16,9939,938,23,58.87,3181.79
+CMP05,Email - Loyalty Monthly,Email,2026-03-23,10313,919,21,57.95,2917.05
+CMP05,Email - Loyalty Monthly,Email,2026-03-30,10457,766,17,62.44,2453.08
+CMP05,Email - Loyalty Monthly,Email,2026-04-06,9646,840,22,64.43,3232.32
+CMP05,Email - Loyalty Monthly,Email,2026-04-13,9586,933,24,62.35,2845.72
+CMP05,Email - Loyalty Monthly,Email,2026-04-20,11290,1061,24,62.51,2994.79
+CMP05,Email - Loyalty Monthly,Email,2026-04-27,10956,863,23,58.08,2822.50
+CMP05,Email - Loyalty Monthly,Email,2026-05-04,12318,914,21,64.93,3141.69
+CMP05,Email - Loyalty Monthly,Email,2026-05-11,12948,1036,23,67.38,3504.35
+CMP05,Email - Loyalty Monthly,Email,2026-05-18,9776,943,24,67.31,3347.65
+CMP05,Email - Loyalty Monthly,Email,2026-05-25,12090,1033,26,60.61,3742.62
+CMP05,Email - Loyalty Monthly,Email,2026-06-01,11910,1090,22,54.27,3243.13
+CMP05,Email - Loyalty Monthly,Email,2026-06-08,10045,768,16,58.68,1865.63
+CMP05,Email - Loyalty Monthly,Email,2026-06-15,11352,999,25,61.90,3111.94
+CMP05,Email - Loyalty Monthly,Email,2026-06-22,9357,750,15,60.70,1720.25
+CMP05,Email - Loyalty Monthly,Email,2026-06-29,11401,906,22,60.23,3253.70
+CMP05,Email - Loyalty Monthly,Email,2026-07-06,11108,936,20,59.67,2793.96
+CMP05,Email - Loyalty Monthly,Email,2026-07-13,11690,1106,25,55.64,3422.23
+CMP05,Email - Loyalty Monthly,Email,2026-07-20,9955,957,25,57.41,3020.67
+CMP05,Email - Loyalty Monthly,Email,2026-07-27,9497,822,20,59.16,2369.04
+CMP05,Email - Loyalty Monthly,Email,2026-08-03,10911,858,19,53.46,2341.74
+CMP05,Email - Loyalty Monthly,Email,2026-08-10,9669,770,15,58.82,1882.73
+CMP05,Email - Loyalty Monthly,Email,2026-08-17,11511,891,19,63.92,2541.25
+CMP05,Email - Loyalty Monthly,Email,2026-08-24,10280,921,23,58.90,2723.75
+CMP05,Email - Loyalty Monthly,Email,2026-08-31,12236,1093,28,62.08,3883.96
+CMP05,Email - Loyalty Monthly,Email,2026-09-07,10409,935,23,56.52,2746.63
+CMP05,Email - Loyalty Monthly,Email,2026-09-14,11366,1003,26,57.08,3941.12
+CMP05,Email - Loyalty Monthly,Email,2026-09-21,10106,889,19,54.60,2472.19
+CMP05,Email - Loyalty Monthly,Email,2026-09-28,10161,900,23,52.40,3004.47
+CMP05,Email - Loyalty Monthly,Email,2026-10-05,10198,838,19,59.63,2555.56
+CMP05,Email - Loyalty Monthly,Email,2026-10-12,11616,850,22,60.49,3001.83
+CMP05,Email - Loyalty Monthly,Email,2026-10-19,12190,904,18,55.69,2750.22
+CMP05,Email - Loyalty Monthly,Email,2026-10-26,11235,873,21,60.45,2658.39
+CMP05,Email - Loyalty Monthly,Email,2026-11-02,12649,993,24,71.06,3310.71
+CMP05,Email - Loyalty Monthly,Email,2026-11-09,14000,1147,24,63.33,3590.52
+CMP05,Email - Loyalty Monthly,Email,2026-11-16,14382,1312,27,63.42,3745.57
+CMP05,Email - Loyalty Monthly,Email,2026-11-23,13341,1141,29,73.83,4240.10
+CMP05,Email - Loyalty Monthly,Email,2026-11-30,14359,1397,35,71.19,5289.53
+CMP06,Email - Win-Back,Email,2026-09-07,5105,298,5,44.83,750.11
+CMP06,Email - Win-Back,Email,2026-09-14,6286,398,7,44.03,959.68
+CMP06,Email - Win-Back,Email,2026-09-21,6135,339,5,39.75,663.12
+CMP06,Email - Win-Back,Email,2026-09-28,6560,440,7,41.36,1071.43
+CMP06,Email - Win-Back,Email,2026-10-05,6572,443,8,44.18,1133.25
+CMP06,Email - Win-Back,Email,2026-10-12,5681,306,5,45.00,713.08
+CMP06,Email - Win-Back,Email,2026-10-19,6871,384,6,42.79,708.30
+CMP06,Email - Win-Back,Email,2026-10-26,6413,427,6,42.64,885.80
+CMP06,Email - Win-Back,Email,2026-11-02,7711,525,9,55.05,1061.05
+CMP06,Email - Win-Back,Email,2026-11-09,7307,449,9,49.72,1053.85
+CMP06,Email - Win-Back,Email,2026-11-16,6222,409,8,56.69,1105.23
+CMP06,Email - Win-Back,Email,2026-11-23,6039,371,7,48.93,842.58
+CMP06,Email - Win-Back,Email,2026-11-30,7871,444,8,52.57,1027.75
+CMP07,Display - Brand Awareness,Display,2026-04-06,940365,1875,7,660.40,1046.31
+CMP07,Display - Brand Awareness,Display,2026-04-13,978909,2010,7,623.40,912.50
+CMP07,Display - Brand Awareness,Display,2026-04-20,954955,1938,8,645.98,934.25
+CMP07,Display - Brand Awareness,Display,2026-04-27,884335,1645,7,581.70,996.77
+CMP07,Display - Brand Awareness,Display,2026-05-04,898735,1582,7,626.97,1007.34
+CMP07,Display - Brand Awareness,Display,2026-05-11,971778,1529,6,617.43,735.74
+CMP07,Display - Brand Awareness,Display,2026-05-18,974024,1946,8,646.87,928.71
+CMP07,Display - Brand Awareness,Display,2026-05-25,844640,1664,7,644.84,897.43
+CMP07,Display - Brand Awareness,Display,2026-06-01,1007171,2033,8,670.19,1191.32
+CMP07,Display - Brand Awareness,Display,2026-06-08,1010526,1901,7,688.75,908.72
+CMP07,Display - Brand Awareness,Display,2026-06-15,982658,1689,7,619.60,851.46
+CMP07,Display - Brand Awareness,Display,2026-06-22,865544,1552,5,574.38,598.11
+CMP07,Display - Brand Awareness,Display,2026-06-29,975343,1688,6,665.89,914.10
+CMP07,Display - Brand Awareness,Display,2026-07-06,946461,1909,8,571.77,957.80
+CMP07,Display - Brand Awareness,Display,2026-07-13,958847,1675,6,657.14,743.77
+CMP07,Display - Brand Awareness,Display,2026-07-20,856266,1375,5,664.95,741.19
+CMP07,Display - Brand Awareness,Display,2026-07-27,925421,1854,6,585.86,759.18
+CMP07,Display - Brand Awareness,Display,2026-08-03,841815,1290,5,572.64,594.91
+CMP07,Display - Brand Awareness,Display,2026-08-10,844789,1516,5,601.90,589.07
+CMP07,Display - Brand Awareness,Display,2026-08-17,955275,1620,6,582.99,743.78
+CMP07,Display - Brand Awareness,Display,2026-08-24,826765,1595,6,625.62,870.30
+CMP07,Display - Brand Awareness,Display,2026-08-31,1013816,2022,8,641.48,1172.84
+CMP07,Display - Brand Awareness,Display,2026-09-07,783409,1462,6,631.00,706.76
+CMP07,Display - Brand Awareness,Display,2026-09-14,809654,1375,5,613.98,645.39
+CMP07,Display - Brand Awareness,Display,2026-09-21,967916,1697,6,561.39,787.43
+CMP07,Display - Brand Awareness,Display,2026-09-28,771415,1430,5,584.17,706.80
+CMP07,Display - Brand Awareness,Display,2026-10-05,790488,1614,5,597.06,766.79
+CMP07,Display - Brand Awareness,Display,2026-10-12,1008541,1603,6,673.75,781.58
+CMP07,Display - Brand Awareness,Display,2026-10-19,817104,1581,6,599.95,722.54
+CMP07,Display - Brand Awareness,Display,2026-10-26,1021831,1675,6,638.24,843.51
+CMP08,Affiliate - Partner Network,Affiliate,2026-01-05,82262,1549,16,366.93,2436.38
+CMP08,Affiliate - Partner Network,Affiliate,2026-01-12,74585,1541,19,350.57,2646.34
+CMP08,Affiliate - Partner Network,Affiliate,2026-01-19,78903,1645,18,369.96,2084.04
+CMP08,Affiliate - Partner Network,Affiliate,2026-01-26,72745,1405,18,370.69,2370.26
+CMP08,Affiliate - Partner Network,Affiliate,2026-02-02,68823,1277,16,350.68,2029.30
+CMP08,Affiliate - Partner Network,Affiliate,2026-02-09,90278,1928,24,337.07,3311.98
+CMP08,Affiliate - Partner Network,Affiliate,2026-02-16,71298,1440,17,302.58,2364.55
+CMP08,Affiliate - Partner Network,Affiliate,2026-02-23,86463,1497,16,367.18,1943.19
+CMP08,Affiliate - Partner Network,Affiliate,2026-03-02,98829,1734,24,376.83,3383.43
+CMP08,Affiliate - Partner Network,Affiliate,2026-03-09,86867,1629,19,340.69,2883.79
+CMP08,Affiliate - Partner Network,Affiliate,2026-03-16,97588,2063,29,342.02,4228.48
+CMP08,Affiliate - Partner Network,Affiliate,2026-03-23,87467,1516,20,341.61,2943.04
+CMP08,Affiliate - Partner Network,Affiliate,2026-03-30,83438,1891,23,394.04,3178.14
+CMP08,Affiliate - Partner Network,Affiliate,2026-04-06,93198,1791,19,370.69,2473.73
+CMP08,Affiliate - Partner Network,Affiliate,2026-04-13,90417,1851,22,360.55,2704.32
+CMP08,Affiliate - Partner Network,Affiliate,2026-04-20,98704,1993,22,383.92,2947.72
+CMP08,Affiliate - Partner Network,Affiliate,2026-04-27,85995,1792,22,338.22,3291.16
+CMP08,Affiliate - Partner Network,Affiliate,2026-05-04,82308,1404,17,422.74,2150.35
+CMP08,Affiliate - Partner Network,Affiliate,2026-05-11,94738,1616,18,380.95,2603.14
+CMP08,Affiliate - Partner Network,Affiliate,2026-05-18,87714,1707,20,380.78,2436.95
+CMP08,Affiliate - Partner Network,Affiliate,2026-05-25,106302,1839,23,407.68,3307.47
+CMP08,Affiliate - Partner Network,Affiliate,2026-06-01,98293,2142,23,347.85,2966.82
+CMP08,Affiliate - Partner Network,Affiliate,2026-06-08,97988,1808,21,345.03,2913.76
+CMP08,Affiliate - Partner Network,Affiliate,2026-06-15,77702,1621,22,375.35,2877.49
+CMP08,Affiliate - Partner Network,Affiliate,2026-06-22,97755,2125,25,347.36,3326.09
+CMP08,Affiliate - Partner Network,Affiliate,2026-06-29,96670,1973,25,372.76,2900.00
+CMP08,Affiliate - Partner Network,Affiliate,2026-07-06,89176,1729,23,328.22,2789.82
+CMP08,Affiliate - Partner Network,Affiliate,2026-07-13,97343,2220,27,349.15,3214.48
+CMP08,Affiliate - Partner Network,Affiliate,2026-07-20,75353,1630,21,333.92,2895.93
+CMP08,Affiliate - Partner Network,Affiliate,2026-07-27,88159,1941,25,376.11,3752.83
+CMP08,Affiliate - Partner Network,Affiliate,2026-08-03,92294,1925,21,367.75,3079.02
+CMP08,Affiliate - Partner Network,Affiliate,2026-08-10,99942,1729,24,337.99,3302.39
+CMP08,Affiliate - Partner Network,Affiliate,2026-08-17,95136,2041,27,392.44,3375.42
+CMP08,Affiliate - Partner Network,Affiliate,2026-08-24,92026,1794,24,356.04,3690.55
+CMP08,Affiliate - Partner Network,Affiliate,2026-08-31,84181,1692,23,365.17,3169.66
+CMP08,Affiliate - Partner Network,Affiliate,2026-09-07,96199,2103,29,396.97,3833.14
+CMP08,Affiliate - Partner Network,Affiliate,2026-09-14,91663,2098,28,389.48,4173.41
+CMP08,Affiliate - Partner Network,Affiliate,2026-09-21,77683,1687,21,380.39,2852.53
+CMP08,Affiliate - Partner Network,Affiliate,2026-09-28,87381,1770,19,383.47,2382.42
+CMP08,Affiliate - Partner Network,Affiliate,2026-10-05,98272,1816,22,347.69,2995.97
+CMP08,Affiliate - Partner Network,Affiliate,2026-10-12,82539,1502,18,368.79,2331.27
+CMP08,Affiliate - Partner Network,Affiliate,2026-10-19,103333,2060,25,356.64,3224.84
+CMP08,Affiliate - Partner Network,Affiliate,2026-10-26,86240,1764,19,411.91,2262.35
+CMP08,Affiliate - Partner Network,Affiliate,2026-11-02,89632,1677,18,404.90,2551.30
+CMP08,Affiliate - Partner Network,Affiliate,2026-11-09,117302,2230,26,429.68,3484.18
+CMP08,Affiliate - Partner Network,Affiliate,2026-11-16,109452,2497,32,430.08,3664.84
+CMP08,Affiliate - Partner Network,Affiliate,2026-11-23,117954,2407,32,396.80,4095.90
+CMP08,Affiliate - Partner Network,Affiliate,2026-11-30,102517,2087,27,429.12,3151.24
+CMP09,Social - Holiday Gift Guide,Social,2026-11-02,276780,3944,33,1242.84,4189.48
+CMP09,Social - Holiday Gift Guide,Social,2026-11-09,314617,4439,42,1209.56,5601.97
+CMP09,Social - Holiday Gift Guide,Social,2026-11-16,289522,3767,33,1208.26,3825.29
+CMP09,Social - Holiday Gift Guide,Social,2026-11-23,261380,3283,27,1201.59,3765.30
+CMP09,Social - Holiday Gift Guide,Social,2026-11-30,297254,3477,31,1203.49,4007.60
+CMP10,Display - Retargeting,Display,2026-06-01,6666,35,2,11.41,268.63
+CMP10,Display - Retargeting,Display,2026-06-08,170951,913,20,321.69,2658.19
+CMP10,Display - Retargeting,Display,2026-06-15,147809,1002,23,270.76,3282.43
+CMP10,Display - Retargeting,Display,2026-06-22,176179,927,23,276.95,2899.98
+CMP10,Display - Retargeting,Display,2026-06-29,176376,1018,25,289.42,3678.36
+CMP10,Display - Retargeting,Display,2026-07-06,132528,725,19,289.69,2640.00
+CMP10,Display - Retargeting,Display,2026-07-13,140100,781,18,264.58,2246.04
+CMP10,Display - Retargeting,Display,2026-07-20,134593,918,20,315.82,2898.32
+CMP10,Display - Retargeting,Display,2026-07-27,162408,1047,28,278.24,4259.30
+CMP10,Display - Retargeting,Display,2026-08-03,162711,1080,30,279.03,4202.00
+CMP10,Display - Retargeting,Display,2026-08-10,147795,783,20,313.79,2532.49
+CMP10,Display - Retargeting,Display,2026-08-17,156389,974,24,269.54,3610.55
+CMP10,Display - Retargeting,Display,2026-08-24,166426,1093,28,293.77,3227.61
+CMP10,Display - Retargeting,Display,2026-08-31,141133,811,22,300.82,3156.03
+CMP10,Display - Retargeting,Display,2026-09-07,146050,789,17,311.28,2078.43
+CMP10,Display - Retargeting,Display,2026-09-14,134472,916,21,310.48,3107.79
+CMP10,Display - Retargeting,Display,2026-09-21,151075,870,24,282.00,3251.16
+CMP10,Display - Retargeting,Display,2026-09-28,156980,901,21,261.45,3064.28
+CMP10,Display - Retargeting,Display,2026-10-05,176434,1208,26,317.03,3112.46
+CMP10,Display - Retargeting,Display,2026-10-12,165360,1023,25,283.48,3564.25
+CMP10,Display - Retargeting,Display,2026-10-19,159289,1010,24,295.17,3154.97
+CMP10,Display - Retargeting,Display,2026-10-26,158479,961,27,296.43,3432.96
+CMP10,Display - Retargeting,Display,2026-11-02,208397,1122,31,319.64,4444.52
+CMP10,Display - Retargeting,Display,2026-11-09,158493,900,21,370.79,2780.18
+CMP10,Display - Retargeting,Display,2026-11-16,209977,1213,32,371.58,3822.91
+CMP10,Display - Retargeting,Display,2026-11-23,176148,1073,26,341.77,3765.94
+CMP10,Display - Retargeting,Display,2026-11-30,189589,996,23,323.40,3489.79

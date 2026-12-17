@@ -1,0 +1,7 @@
+decision,reason,records_affected,rows_before,rows_after,verification
+Remove exact duplicate rows,Upload retry repeated lines; each line_id is one sale,23,41476,41453,line_id unique afterward: True
+Exclude voided lines,POS records a voided line with quantity 0,52,41453,41401,lowest quantity afterward: 1
+Standardize category labels,Case and spacing variants; 'Bed & Bath' renamed 'Bedding & Bath' in 2026,528,41401,41401,"labels afterward: 5, all in the dictionary: True"
+Recover missing unit prices,Price service outage; list price applies (no 2026 price changes),49,41401,41401,missing prices afterward: 0
+Flag bulk lines (quantity 50 or more),Confirmed corporate order: legitimate but unusual; keep,1,41401,41401,kept and flagged
+Flag lines with no unit cost,New product P058 has no standard cost; exclude from profit measures only,144,41401,41401,kept and flagged
