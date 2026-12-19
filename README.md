@@ -3,6 +3,9 @@
 These are the student materials for *Python for Business in the Age of AI*. HarborPoint
 Retail Group, its people, and all of its data are fictional; the records are synthetic.
 
+The book is free to read and download, as a PDF or an EPUB, from its own repository:
+[python-for-business](https://github.com/markumreed/python-for-business).
+
 | Folder | What it holds |
 | :--- | :--- |
 | `datasets/` | The data files and `data-dictionary.md` (read it first) |
